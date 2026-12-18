@@ -1,5 +1,5 @@
 /* Offline support. Bump CACHE when you change any app file so phones pick up the update. */
-const CACHE = 'strength-log-v1';
+const CACHE = 'strength-log-v2';
 const ASSETS = [
   './', 'index.html', 'style.css', 'app.js', 'data.js', 'manifest.webmanifest',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/apple-touch-icon.png'
